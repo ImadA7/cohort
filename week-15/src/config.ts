@@ -1,0 +1,1 @@
+export const JWt_PASSWORD="2Y987"
